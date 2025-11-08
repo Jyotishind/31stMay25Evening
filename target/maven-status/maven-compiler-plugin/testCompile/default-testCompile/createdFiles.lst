@@ -1,0 +1,9 @@
+stepDefinitions\OutlineExample.class
+assertion_Study\AssertMethods.class
+runner\HealthInsuranceRunner.class
+stepDefinitions\MultiDataTest.class
+stepDefinitions\Ex_scenario.class
+stepDefinitions\DataTableStudy.class
+hooks\Hooks.class
+stepDefinitions\HealthInsurance.class
+stepDefinitions\MultipleScenarios.class
