@@ -12,7 +12,7 @@ import io.cucumber.testng.CucumberOptions;
 //		"C:\\Users\\shind\\eclipse-workspace\\31May_BDD\\src\\test\\resources\\FeatureFile\\ExampleOutline.feature"
 //		"C:\\Users\\shind\\eclipse-workspace\\31May_BDD\\src\\test\\resources\\FeatureFile\\Hook_Example.feature"
 //		"C:\\Users\\shind\\eclipse-workspace\\31May_BDD\\src\\test\\resources\\coverFoxFeatures\\Coverfox.feature"
-		"C:\\Users\\shind\\eclipse-workspace\\31May_BDD\\src\\test\\resources\\coverFoxFeatures\\Example.feature"
+		"C:\\Users\\KUNAL\\Documents\\31stMay25Evening\\src\\test\\resources\\coverFoxFeatures\\Example.feature"
 		},
           glue = {"stepDefinitions" ,"hooks"},
           plugin={"pretty","html:target/cucumber-reports/reports.html"}, publish=true, dryRun = true

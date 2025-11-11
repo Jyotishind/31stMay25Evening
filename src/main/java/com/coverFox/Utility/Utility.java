@@ -24,7 +24,7 @@ public class Utility {
 	{
 		Properties property = new Properties();
 		FileInputStream MyFile = new FileInputStream(
-				"C:\\Users\\shind\\eclipse-workspace\\31May_BDD\\src\\main\\resources\\config\\config.properties" );
+				"C:\\Users\\KUNAL\\Documents\\31stMay25Evening\\src\\main\\resources\\config\\config.properties" );
 		property.load(MyFile);
 		String value = property.getProperty(key);
 		System.out.println("Reading "+ key +"and value is " + value);

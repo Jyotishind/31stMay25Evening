@@ -70,6 +70,7 @@ public class HealthInsurance {
 		System.out.println("matching Health Insurace Plans should be displayed");
 		  String actualResult = coverfox_Result.Matchingpalns();
 		  Reporter.log("actual result is "+actualResult,true);
+		  Reporter.log("changes made by Akanksha", true);
 	}
 
 
