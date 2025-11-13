@@ -89,6 +89,8 @@ public void user_provide_age_as_and_click_on_next_button(String string) throws I
 	    // Write code here that turns the phrase above into concrete actions
 		coverfoxAddress_details_page.PincodeErrorMsg();
 		coverfoxAddress_details_page.MobileNoErrorMsg();
+		
+		Reporter.log("changes ,made by pranjali", true);
 	}
 
 

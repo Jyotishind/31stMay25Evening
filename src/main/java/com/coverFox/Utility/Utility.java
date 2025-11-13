@@ -24,7 +24,7 @@ public class Utility {
 	{
 		Properties property = new Properties();
 		FileInputStream MyFile = new FileInputStream(
-				"C:\\Users\\shind\\eclipse-workspace\\31May_BDD\\src\\main\\resources\\config\\config.properties" );
+				"/Users/amarwattamwar/31stMay25Evening/src/main/resources/config/config.properties" );
 		property.load(MyFile);
 		String value = property.getProperty(key);
 		System.out.println("Reading "+ key +"and value is " + value);
@@ -35,7 +35,7 @@ public class Utility {
 	{
 		FileInputStream myFile = new FileInputStream("D:\\31MayTesting documents\\Automation\\Worksheet.xlsx");
 		Sheet sheet = WorkbookFactory.create(myFile).getSheet(sheetName);
-		String testdata = sheet.getRow(row).getCell(cell).getStringCellValue();
+		String testdata = sheet.getRow(row).getCell(cell).getStringCellValue();	
 		System.out.println("Reading data from Excel "+ testdata);
 		return testdata;
 		
